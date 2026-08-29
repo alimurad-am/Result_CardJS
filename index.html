@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="Main-div">
+      <h1 id="heading-1">Check Your Result</h1>
+      <form onsubmit="tolalMarks(event)" id="card">
+        <div>
+          <label for="subject">Math:</label>
+          <input type="number" id="math" required min="0" max="100" />
+        </div>
+        <div>
+          <label for="subject">Physics:</label>
+          <input type="number" id="physics" required min="0" max="100" />
+        </div>
+        <div>
+          <label for="subject">English:</label>
+          <input type="number" id="english" required min="0" max="100" />
+        </div>
+        <div>
+          <label for="subject">Islamiyat:</label>
+          <input type="number" id="islamiyat" required min="0" max="100" />
+        </div>
+        <div>
+          <label for="Urdu">Urdu:</label>
+          <input type="number" id="urdu" required min="0" max="100" />
+        </div>
+        <div>
+          <label for="Biology">Biology:</label>
+          <input type="number" id="biology" required min="0" max="100" />
+        </div>
+        <button type="submit" id="btn">Chek Result</button>
+      </form>
+      <div id="Result-div">
+        <p id="obtainedMarks">Obtained Marks:</p>
+        <p id="percentage">Percentage:</p>
+        <p id="rank">Grade:</p>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
